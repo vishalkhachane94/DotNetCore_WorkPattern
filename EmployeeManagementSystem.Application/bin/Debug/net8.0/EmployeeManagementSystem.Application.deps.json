@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "EmployeeManagementSystem.Application/1.0.0": {
+        "dependencies": {
+          "EmployeeManagementSystem.Domain": "1.0.0"
+        },
+        "runtime": {
+          "EmployeeManagementSystem.Application.dll": {}
+        }
+      },
+      "EmployeeManagementSystem.Domain/1.0.0": {
+        "runtime": {
+          "EmployeeManagementSystem.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EmployeeManagementSystem.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "EmployeeManagementSystem.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\bin\Debug\net8.0\EmployeeManagementSystem.Domain.deps.json
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\bin\Debug\net8.0\EmployeeManagementSystem.Domain.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\bin\Debug\net8.0\EmployeeManagementSystem.Domain.pdb
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\EmployeeManagementSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\EmployeeManagementSystem.Domain.AssemblyInfoInputs.cache
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\EmployeeManagementSystem.Domain.AssemblyInfo.cs
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\EmployeeManagementSystem.Domain.csproj.CoreCompileInputs.cache
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\EmployeeManagementSystem.Domain.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\refint\EmployeeManagementSystem.Domain.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\EmployeeManagementSystem.Domain.pdb
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Domain\obj\Debug\net8.0\ref\EmployeeManagementSystem.Domain.dll

@@ -1,0 +1,15 @@
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\bin\Debug\net8.0\EmployeeManagementSystem.Application.deps.json
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\bin\Debug\net8.0\EmployeeManagementSystem.Application.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\bin\Debug\net8.0\EmployeeManagementSystem.Application.pdb
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\bin\Debug\net8.0\EmployeeManagementSystem.Domain.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\bin\Debug\net8.0\EmployeeManagementSystem.Domain.pdb
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.csproj.AssemblyReference.cache
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.AssemblyInfoInputs.cache
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.AssemblyInfo.cs
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.csproj.CoreCompileInputs.cache
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\Employee.DBF86555.Up2Date
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\refint\EmployeeManagementSystem.Application.dll
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\EmployeeManagementSystem.Application.pdb
+E:\DotNet FullStack Learning\EmployeeManagementSystem.API\EmployeeManagementSystem.Application\obj\Debug\net8.0\ref\EmployeeManagementSystem.Application.dll
